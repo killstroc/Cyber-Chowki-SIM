@@ -1,0 +1,7 @@
+# compiled program and build files
+*.exe
+*.o
+*.layout
+# temporary files made by the GUI server
+input.txt
+out.txt
