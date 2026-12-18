@@ -1,4 +1,4 @@
-<p align="center"><img src="image/banner.png" width="760" alt="cyber chowki console banner"></p>
+<p align="center"><img src="images/banner.png" width="760" alt="cyber chowki console banner"></p>
 
 
 # Cyber Chowki SIM — Port Scanner & Risk Checker
