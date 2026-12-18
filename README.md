@@ -1,3 +1,6 @@
+<p align="center"><img src="image/banner.png" width="760" alt="cyber chowki console banner"></p>
+
+
 # Cyber Chowki SIM — Port Scanner & Risk Checker
 
 A **C++ console program** that works like a security checkpoint (*chowki*) for a small computer lab. It lists the lab's PCs, scans the open ports of one PC, gives it a risk score, and can close its ports — plus a **retro web GUI** that runs on top of the same C++ program.
